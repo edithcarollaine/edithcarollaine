@@ -42,8 +42,9 @@ Quando um problema se repete, eu resolvo na raiz: transformo o chamado repetitiv
 
 ## 📌 Agora
 
-- Automatizando tarefas repetitivas do suporte técnico
-- Candidata ao mestrado do PPCA — UFPA, Campus Tucuruí
+- 🔧 Automatizando tarefas repetitivas do suporte técnico
+- 🎓 Preparando meu pré-projeto de mestrado para o PPCA — UFPA, Campus Tucuruí
+- 📚 Estudando Django REST Framework e automações com n8n e agentes de IA (Udemy)
 
 ## 📫 Contato
 
