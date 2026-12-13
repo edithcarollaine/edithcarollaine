@@ -1,4 +1,4 @@
-# Olá, eu sou a Edith 👋
+# Olá, eu sou a Edith Carollaine 👋
 
 Formanda em **Engenharia da Computação** pela **UFPA, Campus Tucuruí**, e trabalho com **suporte técnico** remoto e presencial.
 Quando um problema se repete, eu resolvo na raiz: transformo o chamado repetitivo em automação.
