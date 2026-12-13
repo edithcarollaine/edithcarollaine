@@ -34,10 +34,10 @@ No suporte, desenvolvo automações em Python e PowerShell para tarefas recorren
 | Projeto | O que é | Stack |
 | --- | --- | --- |
 | [**LabHub**](https://github.com/edithcarollaine/labhub) | Meu TCC: reserva de laboratórios e empréstimo de equipamentos da UFPA Tucuruí, com login institucional Google, bloqueio de reservas sobrepostas e notificações. | React · TypeScript · FastAPI · MongoDB |
+| [**ferramentas-suporte-ti**](https://github.com/edithcarollaine/ferramentas-suporte-ti) | Ferramentas que criei no suporte técnico para reduzir chamados recorrentes: calibrador de impressoras de etiquetas pela rede e autoclick para manter o áudio de painéis web. | Python · PowerShell · TSPL |
 | [**windows-setup-tool**](https://github.com/edithcarollaine/windows-setup-tool) | Prepara uma máquina Windows nova: instala programas via winget, cria pastas e configura variáveis de ambiente. | Python · Tkinter · winget |
 | [**gerador-de-etiquetas**](https://github.com/edithcarollaine/gerador-de-etiquetas) | API que gera etiquetas com código de barras, em arquitetura de camadas e com testes. | Python · Flask · pytest |
 | [**automacoes-python**](https://github.com/edithcarollaine/automacoes-python) | Automações de escritório: cadastros a partir de planilhas, certificados em lote e coleta de dados da web. | Python · openpyxl · Selenium · Pillow |
-| [**file-renamer**](https://github.com/edithcarollaine/file-renamer) | Renomeia em sequência os arquivos de uma pasta, com interface gráfica e executável para Windows. | Python · Tkinter |
 | [**cardapio-digital-nextjs**](https://github.com/edithcarollaine/cardapio-digital-nextjs) | Cardápio digital de restaurante com escolha entre comer no local ou levar. | Next.js · TypeScript · Prisma |
 
 ## 📌 Agora
