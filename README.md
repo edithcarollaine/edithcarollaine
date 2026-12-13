@@ -1,9 +1,9 @@
-# Olá, eu sou a Edith Carollaine 👋
+# Olá, eu sou a Edith 👋
 
-Formanda em **Engenharia da Computação** pela **UFPA, Campus Tucuruí**, e trabalho com **suporte técnico** remoto e presencial.
-Quando um problema se repete, eu resolvo na raiz: transformo o chamado repetitivo em automação.
+**Desenvolvedora back-end Python** com experiência em **suporte técnico**, formanda em **Engenharia da Computação** pela **UFPA, Campus Tucuruí**.
+Gosto de resolver problemas na raiz: quando algo se repete, eu transformo em código.
 
-> 💡 Um script em PowerShell que escrevi para painéis hospitalares sem áudio levou os chamados desse problema de **5–6 por dia para zero**.
+No suporte, desenvolvo automações em Python e PowerShell para tarefas recorrentes e cuido da gestão de usuários e acessos no Active Directory.
 
 ## 🛠️ Tecnologias
 
