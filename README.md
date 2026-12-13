@@ -48,4 +48,5 @@ No suporte, desenvolvo automações em Python e PowerShell para tarefas recorren
 
 ## 📫 Contato
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white)](https://edith-carollaine.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edith-carollaine)
