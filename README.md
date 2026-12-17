@@ -1,6 +1,6 @@
 # Olá, eu sou a Edith 👋
 
-**Desenvolvedora back-end Python** com experiência em **suporte técnico**, formanda em **Engenharia da Computação** pela **UFPA, Campus Tucuruí**.
+**Desenvolvedora back-end Python** com experiência em **suporte técnico**, formada em **Engenharia da Computação** pela **UFPA, Campus Tucuruí**.
 Gosto de resolver problemas na raiz: quando algo se repete, eu transformo em código.
 
 No suporte, desenvolvo automações em Python e PowerShell para tarefas recorrentes e cuido da gestão de usuários e acessos no Active Directory.
